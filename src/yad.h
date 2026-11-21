@@ -57,6 +57,9 @@ G_BEGIN_DECLS
 #define YAD_RESPONSE_TIMEOUT   	70
 #define YAD_RESPONSE_ESC        -4      /* 252 */
 
+#define YAD_RESPONSE_INT        130     /* SIGINT response */
+#define YAD_RESPONSE_TERM       143     /* SIGTERM response */
+
 #define YAD_URL_REGEX "(http|https|ftp|file)://[a-zA-Z0-9./_%#&-]+"
 
 #define YAD_POPUP_TIMEOUT       300 /* default timeout for popup dialog */

@@ -67,7 +67,18 @@ sa_usr2 (gint sig)
   if (options.plug != -1)
     gtk_main_quit ();
   else
-    yad_exit (YAD_RESPONSE_CANCEL);
+    switch (sig)
+      {
+      case SIGINT:
+        yad_exit (YAD_RESPONSE_INT);
+        break;
+      case SIGTERM:
+        yad_exit (YAD_RESPONSE_TERM);
+        break;
+      default:
+        yad_exit (YAD_RESPONSE_CANCEL);
+        break;
+      }
 }
 #endif
 
