@@ -380,6 +380,12 @@ handle_stdin (GIOChannel * channel, GIOCondition condition, gpointer data)
   return TRUE;
 }
 
+void
+yad_notification_set_exit_code (gint id)
+{
+  exit_code = id;
+}
+
 gint
 yad_notification_run ()
 {

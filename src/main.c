@@ -176,6 +176,16 @@ yad_exit (gint id)
     }
 
   ret = id;
+
+#ifdef HAVE_TRAY
+  if (options.mode == YAD_MODE_NOTIFICATION)
+    yad_notification_set_exit_code (ret);
+#endif
+#ifdef HAVE_APPINDICATOR
+  if (options.mode == YAD_MODE_APPINDICATOR)
+    yad_appindicator_set_exit_code (ret);
+#endif
+
   gtk_main_quit ();
 }
 

@@ -757,9 +757,11 @@ void dnd_init (GtkWidget *w);
 
 #ifdef HAVE_TRAY
 gint yad_notification_run (void);
+void yad_notification_set_exit_code (gint);
 #endif
 #ifdef HAVE_APPINDICATOR
 gint yad_appindicator_run (void);
+void yad_appindicator_set_exit_code (gint);
 #endif
 gint yad_popup_run (void);
 gint yad_print_run (void);
