@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Brazilian\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-11-19 09:16+0200\n"
+"POT-Creation-Date: 2026-11-21 08:31+0200\n"
 "PO-Revision-Date: 2026-09-21 08:30-0300\n"
 "Last-Translator: Cristiano Fraga G. Nunes <cfgnunes@gmail.com>\n"
 "Language-Team: Brazilian\n"
@@ -138,40 +138,40 @@ msgstr "Não foi possível analisar o arquivo %s: %s\n"
 msgid "Unable to open directory %s: %s\n"
 msgstr "Não foi possível abrir o diretório %s: %s\n"
 
-#: src/main.c:142 src/main.c:498
+#: src/main.c:142 src/main.c:508
 #, c-format
 msgid "%d sec"
 msgstr "%d seg"
 
-#: src/main.c:748 src/main.c:755
+#: src/main.c:758 src/main.c:765
 #, c-format
 msgid "Unable to parse YAD_OPTIONS: %s\n"
 msgstr "Não foi possível interpretar YAD_OPTIONS: %s\n"
 
-#: src/main.c:766
+#: src/main.c:776
 #, c-format
 msgid "Unable to parse command line: %s\n"
 msgstr "Não foi possível analisar a linha de comando: %s\n"
 
-#: src/main.c:780
+#: src/main.c:790
 msgid ""
 "WARNING: Using splash option is deprecated, please use --window-type instead"
 msgstr "AVISO: A opção splash está obsoleta, use --window-type em seu lugar"
 
-#: src/main.c:790
+#: src/main.c:800
 #, c-format
 msgid "Unable to change directory to %s: %s\n"
 msgstr "Não foi possível mudar o diretório para %s: %s\n"
 
-#: src/main.c:819
+#: src/main.c:829
 msgid "WARNING: Using gtkrc option is deprecated, please use --css instead\n"
 msgstr "AVISO: A opção gtkrc está obsoleta, use --css em seu lugar\n"
 
-#: src/main.c:893
+#: src/main.c:903
 msgid "WARNING: --plug mode not supported outside X11\n"
 msgstr "AVISO: O modo --plug não é suportado fora do X11\n"
 
-#: src/main.c:913
+#: src/main.c:923
 msgid "WARNING: This mode not supported outside X11\n"
 msgstr "AVISO: Este modo não é suportado fora do X11\n"
 
@@ -189,7 +189,7 @@ msgstr "UTF-8 inválido na dica de ferramenta!\n"
 msgid "Unknown command '%s'\n"
 msgstr "Comando desconhecido '%s'\n"
 
-#: src/notification.c:401
+#: src/notification.c:407
 msgid "Yad notification"
 msgstr "Notificação do YAD"
 
@@ -2121,12 +2121,12 @@ msgstr "Configurações"
 msgid "Yes"
 msgstr "Sim"
 
-#: src/util.c:659 src/util.c:720
+#: src/util.c:665 src/util.c:726
 #, c-format
 msgid "WARNING: Run command failed: %s\n"
 msgstr "AVISO: Falha ao executar comando: %s\n"
 
-#: src/util.c:889
+#: src/util.c:895
 msgid "Case _sensitive"
 msgstr "Diferenciar _maiúsculas/minúsculas"
 

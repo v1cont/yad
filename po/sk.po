@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YAD\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-11-19 09:16+0200\n"
+"POT-Creation-Date: 2026-11-21 08:31+0200\n"
 "PO-Revision-Date: 2013-03-30 08:10+0100\n"
 "Last-Translator: Slavko <linux@slavino.sk>\n"
 "Language-Team: slovenčina <debian-l10n-slovak@lists.debian.org>\n"
@@ -142,40 +142,40 @@ msgstr "Nemožno spracovať súbor %s: %s\n"
 msgid "Unable to open directory %s: %s\n"
 msgstr "Nemožno otvoriť adresár %s: %s\n"
 
-#: src/main.c:142 src/main.c:498
+#: src/main.c:142 src/main.c:508
 #, c-format
 msgid "%d sec"
 msgstr "%d s"
 
-#: src/main.c:748 src/main.c:755
+#: src/main.c:758 src/main.c:765
 #, fuzzy, c-format
 msgid "Unable to parse YAD_OPTIONS: %s\n"
 msgstr "Nemožno spracovať súbor %s: %s\n"
 
-#: src/main.c:766
+#: src/main.c:776
 #, c-format
 msgid "Unable to parse command line: %s\n"
 msgstr "Nemožno spracovať príkazový riadok: %s\n"
 
-#: src/main.c:780
+#: src/main.c:790
 msgid ""
 "WARNING: Using splash option is deprecated, please use --window-type instead"
 msgstr ""
 
-#: src/main.c:790
+#: src/main.c:800
 #, fuzzy, c-format
 msgid "Unable to change directory to %s: %s\n"
 msgstr "Nemožno otvoriť adresár %s: %s\n"
 
-#: src/main.c:819
+#: src/main.c:829
 msgid "WARNING: Using gtkrc option is deprecated, please use --css instead\n"
 msgstr ""
 
-#: src/main.c:893
+#: src/main.c:903
 msgid "WARNING: --plug mode not supported outside X11\n"
 msgstr ""
 
-#: src/main.c:913
+#: src/main.c:923
 msgid "WARNING: This mode not supported outside X11\n"
 msgstr ""
 
@@ -193,7 +193,7 @@ msgstr "Neplatné UTF-8 v nástrojovom tipe!\n"
 msgid "Unknown command '%s'\n"
 msgstr "Neznámy príkaz '%s'\n"
 
-#: src/notification.c:401
+#: src/notification.c:407
 msgid "Yad notification"
 msgstr "Informačná ikona Yad"
 
@@ -2229,12 +2229,12 @@ msgstr ""
 msgid "Yes"
 msgstr ""
 
-#: src/util.c:659 src/util.c:720
+#: src/util.c:665 src/util.c:726
 #, c-format
 msgid "WARNING: Run command failed: %s\n"
 msgstr ""
 
-#: src/util.c:889
+#: src/util.c:895
 msgid "Case _sensitive"
 msgstr ""
 

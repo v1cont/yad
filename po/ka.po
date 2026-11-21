@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: yad git\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-11-19 09:16+0200\n"
+"POT-Creation-Date: 2026-11-21 08:31+0200\n"
 "PO-Revision-Date: 2026-01-01 15:41+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -135,42 +135,42 @@ msgstr "%s ფაილის დამუშავების შეცდო�
 msgid "Unable to open directory %s: %s\n"
 msgstr "%s საქაღალდის გახსნის შეცდომა:%s\n"
 
-#: src/main.c:142 src/main.c:498
+#: src/main.c:142 src/main.c:508
 #, c-format
 msgid "%d sec"
 msgstr "%d წმ"
 
-#: src/main.c:748 src/main.c:755
+#: src/main.c:758 src/main.c:765
 #, c-format
 msgid "Unable to parse YAD_OPTIONS: %s\n"
 msgstr "YAD_OPTIONS-ის დამუშავების შეცდომა: %s\n"
 
-#: src/main.c:766
+#: src/main.c:776
 #, c-format
 msgid "Unable to parse command line: %s\n"
 msgstr "ბრძანების პარამეტრების დამუშავების შეცდომა: %s\n"
 
-#: src/main.c:780
+#: src/main.c:790
 msgid ""
 "WARNING: Using splash option is deprecated, please use --window-type instead"
 msgstr ""
 "გაფრთხილება: გაშვების სურათის პარამეტრი მოძველებულია. გამოიყენეთ მის მაგიერ "
 "--window-type"
 
-#: src/main.c:790
+#: src/main.c:800
 #, c-format
 msgid "Unable to change directory to %s: %s\n"
 msgstr "საქაღალდის %s-ზე შეცვლა შეუძლებელია: %s\n"
 
-#: src/main.c:819
+#: src/main.c:829
 msgid "WARNING: Using gtkrc option is deprecated, please use --css instead\n"
 msgstr "გაფრთხილება: gtkrc პარამეტრი მოძველებულია. გამოიყენეთ --css\n"
 
-#: src/main.c:893
+#: src/main.c:903
 msgid "WARNING: --plug mode not supported outside X11\n"
 msgstr "გაფრთხილება: --plug რეჟიმი X11-ის გარეთ მხარდაუჭერელია\n"
 
-#: src/main.c:913
+#: src/main.c:923
 msgid "WARNING: This mode not supported outside X11\n"
 msgstr "გაფრთხილება: ეს რეჟიმი X11-ის გარეთ მხარდაუჭერელია\n"
 
@@ -188,7 +188,7 @@ msgstr "არასწორი UTF-8 მინიშნებაში!\n"
 msgid "Unknown command '%s'\n"
 msgstr "უცნობი ბრძანება '%s'\n"
 
-#: src/notification.c:401
+#: src/notification.c:407
 msgid "Yad notification"
 msgstr "Yad-ის გაფრთხილება"
 
@@ -2146,12 +2146,12 @@ msgstr "მორგება"
 msgid "Yes"
 msgstr "კი"
 
-#: src/util.c:659 src/util.c:720
+#: src/util.c:665 src/util.c:726
 #, c-format
 msgid "WARNING: Run command failed: %s\n"
 msgstr "გაფრთხილება: ბრძანების გაშვების შეცდომა: %s\n"
 
-#: src/util.c:889
+#: src/util.c:895
 msgid "Case _sensitive"
 msgstr "_რეგისტრზე დამოკიდებული"
 
