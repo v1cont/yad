@@ -270,6 +270,12 @@ get_tabs (key_t key, gboolean create)
   YadNTabs *t = NULL;
   int shmid, i, max_tab;
 
+  if (key == -1)
+    {
+      g_printerr ("yad: wrong key for shared memory (-1)\n");
+      return NULL;
+    }
+
   /* get shared memory */
   max_tab = settings->max_tab + 1;
   if (create)
