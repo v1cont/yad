@@ -38,7 +38,7 @@ static gchar *action = NULL;
 
 static GSList *menu_data = NULL;
 
-static gint exit_code;
+static gint exit_code = YAD_RESPONSE_ESC;
 
 static void popup_menu_cb (GtkStatusIcon *, guint, guint, gpointer);
 
