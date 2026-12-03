@@ -47,8 +47,8 @@ grid_create_widget (GtkWidget * dlg)
   has_cb = (options.extra_data != NULL);
 
   grid = gtk_grid_new ();
-  gtk_grid_set_row_spacing (GTK_GRID (grid), 5);
-  gtk_grid_set_column_spacing (GTK_GRID (grid), 5);
+  gtk_grid_set_row_spacing (GTK_GRID (grid), options.grid_data.spacing);
+  gtk_grid_set_column_spacing (GTK_GRID (grid), options.grid_data.spacing);
 
   gtk_grid_set_row_homogeneous (GTK_GRID (grid), options.common_data.homogeneous);
   gtk_grid_set_column_homogeneous (GTK_GRID (grid), options.common_data.homogeneous);

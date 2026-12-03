@@ -433,6 +433,8 @@ static GOptionEntry grid_options[] = {
     N_("Set cell orientation (hor[izontal] or vert[ical])"), N_("TYPE") },
   { "align", 0, G_OPTION_FLAG_NOALIAS, G_OPTION_ARG_CALLBACK, set_align,
     N_("Set alignment of filed labels (left, center or right)"), N_("TYPE") },
+  { "spacing", 0, 0,  G_OPTION_ARG_INT, &options.grid_data.spacing,
+    N_("Set spacing between cells (default - 5)"), N_("NUMBER") },
   { "homogeneous", 0, G_OPTION_FLAG_NOALIAS, G_OPTION_ARG_NONE, &options.common_data.homogeneous,
     N_("Make grid rows height and columns width the same size"), NULL },
   { NULL }
@@ -1884,6 +1886,7 @@ yad_options_init (void)
   options.grid_data.rows = 0;
   options.grid_data.cols = 0;
   options.grid_data.small_icons = FALSE;
+  options.grid_data.spacing = 5;
 
 #ifdef HAVE_HTML
   /* Initialize html data */

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YAD\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-12-03 16:08+0200\n"
+"POT-Creation-Date: 2026-12-04 00:33+0200\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Yannou90 <windaube.non.merci@gmail.com>\n"
 "Language-Team: Français\n"
@@ -278,10 +278,10 @@ msgstr ""
 #: src/option.c:108 src/option.c:110 src/option.c:120 src/option.c:142
 #: src/option.c:146 src/option.c:191 src/option.c:205 src/option.c:347
 #: src/option.c:405 src/option.c:411 src/option.c:427 src/option.c:429
-#: src/option.c:512 src/option.c:520 src/option.c:522 src/option.c:524
-#: src/option.c:526 src/option.c:528 src/option.c:530 src/option.c:534
-#: src/option.c:568 src/option.c:570 src/option.c:624 src/option.c:658
-#: src/option.c:727
+#: src/option.c:437 src/option.c:514 src/option.c:522 src/option.c:524
+#: src/option.c:526 src/option.c:528 src/option.c:530 src/option.c:532
+#: src/option.c:536 src/option.c:570 src/option.c:572 src/option.c:626
+#: src/option.c:660 src/option.c:729
 msgid "NUMBER"
 msgstr "NUMERO"
 
@@ -311,7 +311,7 @@ msgstr ""
 "Mostra un indicatore del tempo mancante alla scomparsa (su, giù, sinistra, "
 "destra)"
 
-#: src/option.c:116 src/option.c:612
+#: src/option.c:116 src/option.c:614
 msgid "POS"
 msgstr "POS"
 
@@ -320,7 +320,7 @@ msgid "Set the dialog text"
 msgstr "Seleziona il testo della finestra di dialogo"
 
 #: src/option.c:118 src/option.c:275 src/option.c:277 src/option.c:355
-#: src/option.c:357 src/option.c:391 src/option.c:532 src/option.c:662
+#: src/option.c:357 src/option.c:391 src/option.c:534 src/option.c:664
 msgid "TEXT"
 msgstr "TESTO"
 
@@ -338,10 +338,10 @@ msgstr ""
 
 #: src/option.c:122 src/option.c:134 src/option.c:187 src/option.c:237
 #: src/option.c:243 src/option.c:245 src/option.c:403 src/option.c:433
-#: src/option.c:435 src/option.c:506 src/option.c:516 src/option.c:566
-#: src/option.c:610 src/option.c:622 src/option.c:634 src/option.c:646
-#: src/option.c:660 src/option.c:723 src/option.c:774 src/option.c:803
-#: src/option.c:805 src/tools.c:93
+#: src/option.c:435 src/option.c:508 src/option.c:518 src/option.c:568
+#: src/option.c:612 src/option.c:624 src/option.c:636 src/option.c:648
+#: src/option.c:662 src/option.c:725 src/option.c:776 src/option.c:805
+#: src/option.c:807 src/tools.c:93
 msgid "TYPE"
 msgstr "TIPO"
 
@@ -357,7 +357,7 @@ msgstr "IMMAGINE"
 msgid "Use specified icon theme instead of default"
 msgstr "Usa il tema desiderato al posto di quello predefinito"
 
-#: src/option.c:126 src/option.c:752 src/browser.c:220 src/tools.c:94
+#: src/option.c:126 src/option.c:754 src/browser.c:220 src/tools.c:94
 msgid "THEME"
 msgstr "TEMA"
 
@@ -365,7 +365,7 @@ msgstr "TEMA"
 msgid "Hide main widget with expander"
 msgstr "Nascondi il widget principale con un expander"
 
-#: src/option.c:128 src/option.c:383 src/option.c:679 src/option.c:743
+#: src/option.c:128 src/option.c:383 src/option.c:681 src/option.c:745
 msgid "[TEXT]"
 msgstr "[TESTO]"
 
@@ -429,7 +429,7 @@ msgstr ""
 
 #: src/option.c:152 src/option.c:154 src/option.c:156 src/option.c:207
 #: src/option.c:317 src/option.c:367 src/option.c:371 src/option.c:417
-#: src/option.c:536 src/option.c:538 src/option.c:540 src/option.c:626
+#: src/option.c:538 src/option.c:540 src/option.c:542 src/option.c:628
 msgid "CMD"
 msgstr "CMD"
 
@@ -446,7 +446,7 @@ msgstr ""
 msgid "Set working directory"
 msgstr "Seleziona se la finestra è senza decorazioni"
 
-#: src/option.c:158 src/option.c:807
+#: src/option.c:158 src/option.c:809
 #, fuzzy
 msgid "PATH"
 msgstr "ICONPATH"
@@ -542,7 +542,7 @@ msgstr "NOMEDELFILE"
 msgid "Set the format for the returned date"
 msgstr "Seleziona il formato della data di ritorno"
 
-#: src/option.c:203 src/option.c:478
+#: src/option.c:203 src/option.c:480
 msgid "PATTERN"
 msgstr "PATTERN"
 
@@ -629,7 +629,7 @@ msgstr "Mostra la finestra di dialogo per la selezione dei file"
 msgid "Set source filename"
 msgstr "Nome del file sorgente"
 
-#: src/option.c:235 src/option.c:311 src/option.c:800 src/option.c:815
+#: src/option.c:235 src/option.c:311 src/option.c:802 src/option.c:817
 msgid "FILENAME"
 msgstr "NOMEDELFILE"
 
@@ -695,8 +695,8 @@ msgid "Set application name"
 msgstr ""
 
 #: src/option.c:269 src/option.c:271 src/option.c:273 src/option.c:283
-#: src/option.c:454 src/option.c:456 src/option.c:554 src/option.c:556
-#: src/option.c:583 src/option.c:599 src/option.c:797
+#: src/option.c:456 src/option.c:458 src/option.c:556 src/option.c:558
+#: src/option.c:585 src/option.c:601 src/option.c:799
 msgid "STRING"
 msgstr ""
 
@@ -720,7 +720,7 @@ msgstr ""
 msgid "Set application authors"
 msgstr ""
 
-#: src/option.c:279 src/option.c:510 src/option.c:514 src/option.c:518
+#: src/option.c:279 src/option.c:512 src/option.c:516 src/option.c:520
 msgid "LIST"
 msgstr ""
 
@@ -802,7 +802,7 @@ msgstr "Seleziona il testo della finestra di dialogo"
 msgid "Show week numbers at the left side of calendar"
 msgstr ""
 
-#: src/option.c:317 src/option.c:538
+#: src/option.c:317 src/option.c:540
 #, fuzzy
 msgid "Set select action"
 msgstr "Seleziona l'azione al click sinistro"
@@ -816,8 +816,8 @@ msgstr ""
 msgid "Set initial color value"
 msgstr "Seleziona il valore iniziale del colore"
 
-#: src/option.c:325 src/option.c:729 src/option.c:731 src/option.c:737
-#: src/option.c:760 src/option.c:762
+#: src/option.c:325 src/option.c:731 src/option.c:733 src/option.c:739
+#: src/option.c:762 src/option.c:764
 msgid "COLOR"
 msgstr "COLORE"
 
@@ -940,7 +940,7 @@ msgstr "Mostra la finestra di dialogo per le tabelle"
 msgid "Add field to form (see man page for list of possible types)"
 msgstr ""
 
-#: src/option.c:401 src/option.c:656
+#: src/option.c:401 src/option.c:658
 msgid "LABEL[:TYPE]"
 msgstr "ETICHETTA[:TIPO]"
 
@@ -987,7 +987,7 @@ msgstr "Mostra la finestra di dialogo per le tabelle"
 msgid "Add cell to grid"
 msgstr ""
 
-#: src/option.c:425 src/option.c:564
+#: src/option.c:425 src/option.c:566
 msgid "LABEL"
 msgstr "ETICHETTA"
 
@@ -1011,86 +1011,90 @@ msgid "Set cell orientation (hor[izontal] or vert[ical])"
 msgstr ""
 
 #: src/option.c:437
+msgid "Set spacing between cells (default - 5)"
+msgstr ""
+
+#: src/option.c:439
 msgid "Make grid rows height and columns width the same size"
 msgstr ""
 
-#: src/option.c:444
+#: src/option.c:446
 #, fuzzy
 msgid "Display HTML dialog"
 msgstr "Mostra la finestra di dialogo per le tabelle"
 
-#: src/option.c:446
+#: src/option.c:448
 #, fuzzy
 msgid "Open specified location"
 msgstr "Usa il font specificato"
 
-#: src/option.c:448
+#: src/option.c:450
 #, fuzzy
 msgid "Turn on browser mode"
 msgstr "- Navigatore di icone"
 
-#: src/option.c:450
+#: src/option.c:452
 msgid "Print clicked uri to stdout"
 msgstr ""
 
-#: src/option.c:452
+#: src/option.c:454
 msgid "Set encoding of input stream data"
 msgstr ""
 
-#: src/option.c:452
+#: src/option.c:454
 msgid "ENCODING"
 msgstr ""
 
-#: src/option.c:454
+#: src/option.c:456
 msgid "Set user agent string"
 msgstr ""
 
-#: src/option.c:456
+#: src/option.c:458
 msgid "Set custom user style"
 msgstr ""
 
-#: src/option.c:458
+#: src/option.c:460
 msgid "Set WebKit property"
 msgstr ""
 
-#: src/option.c:458
+#: src/option.c:460
 msgid "PROP"
 msgstr ""
 
-#: src/option.c:465
+#: src/option.c:467
 msgid "Display icons box dialog"
 msgstr "Mostra una finestra di dialogo contenente icone"
 
-#: src/option.c:467
+#: src/option.c:469
 msgid "Read data from .desktop files in specified directory"
 msgstr "Leggi i dati dai .desktop file nella cartella selezionata"
 
-#: src/option.c:467
+#: src/option.c:469
 msgid "DIR"
 msgstr ""
 
-#: src/option.c:469
+#: src/option.c:471
 msgid "Use compact (list) view"
 msgstr "Utilizza la vista compatta (a lista)"
 
-#: src/option.c:471
+#: src/option.c:473
 msgid "Use GenericName field instead of Name for icon label"
 msgstr ""
 "Utilizza il nome generico piuttosto che il nome come etichetta dell'icona"
 
-#: src/option.c:473
+#: src/option.c:475
 msgid "Set the width of dialog items"
 msgstr "Configura la larghezza degli elementi della finestra di dialogo"
 
-#: src/option.c:475
+#: src/option.c:477
 msgid "Force using specified icon size"
 msgstr ""
 
-#: src/option.c:475 src/option.c:589 src/option.c:725 src/tools.c:92
+#: src/option.c:477 src/option.c:591 src/option.c:727 src/tools.c:92
 msgid "SIZE"
 msgstr "DIMENSIONE"
 
-#: src/option.c:478
+#: src/option.c:480
 #, no-c-format
 msgid ""
 "Use specified pattern for launch command in terminal (default: xterm -e %s)"
@@ -1098,90 +1102,90 @@ msgstr ""
 "Usa il pattern specificato per lanciare i comandi dal terminale "
 "(predefinito: xterm-e% s)"
 
-#: src/option.c:480
+#: src/option.c:482
 msgid "Sort items by name instead of filename"
 msgstr "Ordina gli elementi per nome piuttosto che per nome del file"
 
-#: src/option.c:482
+#: src/option.c:484
 msgid "Sort items in descending order"
 msgstr "Ordina gli elementi in ordine decrescente"
 
-#: src/option.c:484
+#: src/option.c:486
 msgid "Activate items by single click"
 msgstr "Attiva gli elemento solo con un click"
 
-#: src/option.c:486
+#: src/option.c:488
 msgid "Watch fot changes in directory"
 msgstr ""
 
-#: src/option.c:492
+#: src/option.c:494
 msgid "Display list dialog"
 msgstr "Mostra la finestra di dialogo per le liste"
 
-#: src/option.c:494
+#: src/option.c:496
 msgid "Set the column header (see man page for list of possible types)"
 msgstr ""
 
-#: src/option.c:494
+#: src/option.c:496
 msgid "COLUMN[:TYPE]"
 msgstr "COLONNA[:TIPO]"
 
-#: src/option.c:496
+#: src/option.c:498
 msgid "Enbale tree mode"
 msgstr ""
 
-#: src/option.c:498
+#: src/option.c:500
 msgid "Use checkboxes for first column"
 msgstr "Usa checkbox per la prima colonna"
 
-#: src/option.c:500
+#: src/option.c:502
 msgid "Use radioboxes for first column"
 msgstr "Usa radiobox per la prima colonna"
 
-#: src/option.c:502
+#: src/option.c:504
 msgid "Don't show column headers"
 msgstr "Non mostrare l'intestazione delle colonne"
 
-#: src/option.c:504
+#: src/option.c:506
 msgid "Disable clickable column headers"
 msgstr ""
 
-#: src/option.c:506
+#: src/option.c:508
 msgid "Set grid lines (hor[izontal], vert[ical] or both)"
 msgstr ""
 
-#: src/option.c:508
+#: src/option.c:510
 msgid "Print all data from list"
 msgstr "Stampa tutti i dati della lista"
 
-#: src/option.c:510
+#: src/option.c:512
 #, fuzzy
 msgid "Set the list of editable columns"
 msgstr "Configura la larghezza degli elementi della finestra di dialogo"
 
-#: src/option.c:512
+#: src/option.c:514
 #, fuzzy
 msgid "Set the width of a column for start wrapping text"
 msgstr "Configura la larghezza degli elementi della finestra di dialogo"
 
-#: src/option.c:514
+#: src/option.c:516
 #, fuzzy
 msgid "Set the list of wrapped columns"
 msgstr "Seleziona il limite massimo delle linee nella lista"
 
-#: src/option.c:516
+#: src/option.c:518
 #, fuzzy
 msgid "Set ellipsize mode for text columns (none, start, middle or end)"
 msgstr ""
 "Seleziona la modalità arrotondata per il testo delle colonne(TIPO - NONE, "
 "START, MIDDLE or END)"
 
-#: src/option.c:518
+#: src/option.c:520
 #, fuzzy
 msgid "Set the list of ellipsized columns"
 msgstr "Seleziona il limite massimo delle linee nella lista"
 
-#: src/option.c:520
+#: src/option.c:522
 msgid ""
 "Print a specific column. By default or if 0 is specified will be printed all "
 "columns"
@@ -1189,17 +1193,17 @@ msgstr ""
 "Stampa una specifica colonna. Come comportamento predefinito o scegliendo 0 "
 "sarannostampate tutte le colonne"
 
-#: src/option.c:522
+#: src/option.c:524
 msgid "Hide a specific column"
 msgstr "Nascondi una specifica colonna"
 
-#: src/option.c:524
+#: src/option.c:526
 msgid "Set the column expandable by default. 0 sets all columns expandable"
 msgstr ""
 "Seleziona una colonna predefinita estendibile. 0 seleziona tutte le colonne "
 "come estendibili"
 
-#: src/option.c:526
+#: src/option.c:528
 msgid ""
 "Set the quick search column. Default is first column. Set it to 0 for "
 "disable searching"
@@ -1207,868 +1211,868 @@ msgstr ""
 "Seleziona la colonna per la ricerca veloce. Quella predefinita è la prima "
 "colonna.Configura a 0 per disabilitare la ricerca"
 
-#: src/option.c:528
+#: src/option.c:530
 #, fuzzy
 msgid "Set the tooltip column"
 msgstr "Configura l'icona della finestra"
 
-#: src/option.c:530
+#: src/option.c:532
 #, fuzzy
 msgid "Set the row separator column"
 msgstr "Seleziona l'icona dell'elemento a destra"
 
-#: src/option.c:532
+#: src/option.c:534
 #, fuzzy
 msgid "Set the row separator value"
 msgstr "Seleziona il carattere separatore per l'output"
 
-#: src/option.c:534
+#: src/option.c:536
 msgid "Set the limit of rows in list"
 msgstr "Seleziona il limite massimo delle linee nella lista"
 
-#: src/option.c:536
+#: src/option.c:538
 msgid "Set double-click action"
 msgstr "Seleziona l'azione al doppio click"
 
-#: src/option.c:540
+#: src/option.c:542
 #, fuzzy
 msgid "Set row action"
 msgstr "Seleziona l'azione al doppio click"
 
-#: src/option.c:542
+#: src/option.c:544
 msgid "Expand all tree nodes"
 msgstr ""
 
-#: src/option.c:544
+#: src/option.c:546
 msgid "Use regex in search"
 msgstr "Utilizza regular expression nella ricerca"
 
-#: src/option.c:546
+#: src/option.c:548
 #, fuzzy
 msgid "Disable selection"
 msgstr "Mostra la finestra di dialogo per la selezione dei file"
 
-#: src/option.c:548
+#: src/option.c:550
 msgid "Add new records on the top of a list"
 msgstr ""
 
-#: src/option.c:550
+#: src/option.c:552
 msgid "Don't use markup in tooltips"
 msgstr ""
 
-#: src/option.c:552
+#: src/option.c:554
 msgid "Use column name as a header tooltip"
 msgstr ""
 
-#: src/option.c:554
+#: src/option.c:556
 #, fuzzy
 msgid "Set columns alignment"
 msgstr "Seleziona il numero delle colonne della tabella"
 
-#: src/option.c:556
+#: src/option.c:558
 #, fuzzy
 msgid "Set headers alignment"
 msgstr "Seleziona il mese nel calendario"
 
-#: src/option.c:562
+#: src/option.c:564
 #, fuzzy
 msgid "Display notebook dialog"
 msgstr "Mostra una finestra di dialogo a schede"
 
-#: src/option.c:564
+#: src/option.c:566
 msgid "Add a tab to notebook"
 msgstr "Aggiungi una scheda alla finestra di dialogo a schede"
 
-#: src/option.c:566
+#: src/option.c:568
 #, fuzzy
 msgid "Set position of a notebook tabs (top, bottom, left or right)"
 msgstr ""
 "Mostra un indicatore del tempo mancante alla scomparsa (su, giù, sinistra, "
 "destra)"
 
-#: src/option.c:568
+#: src/option.c:570
 msgid "Set tab borders"
 msgstr "Seleziona i bordi delle schede"
 
-#: src/option.c:570
+#: src/option.c:572
 #, fuzzy
 msgid "Set active tab"
 msgstr "Seleziona l'etichetta dell'elemento"
 
-#: src/option.c:572
+#: src/option.c:574
 msgid "Expand tabs"
 msgstr ""
 
-#: src/option.c:574
+#: src/option.c:576
 msgid "Use stack mode"
 msgstr ""
 
-#: src/option.c:581
+#: src/option.c:583
 msgid "Display notification"
 msgstr "Usa la notifica"
 
-#: src/option.c:583 src/option.c:599
+#: src/option.c:585 src/option.c:601
 #, fuzzy
 msgid "Set initial popup menu"
 msgstr "Seleziona il font iniziale"
 
-#: src/option.c:585
+#: src/option.c:587
 msgid "Disable exit on middle click"
 msgstr ""
 
-#: src/option.c:587 src/option.c:601
+#: src/option.c:589 src/option.c:603
 #, fuzzy
 msgid "Doesn't show icon at startup"
 msgstr "Non mostrare la finestra nella lista dei task"
 
-#: src/option.c:589
+#: src/option.c:591
 msgid "Set icon size for fully specified icons (default - 16)"
 msgstr ""
 
-#: src/option.c:597
+#: src/option.c:599
 msgid "Display indicator icon (StatusNotifier/AppIndicator)"
 msgstr ""
 
-#: src/option.c:608
+#: src/option.c:610
 #, fuzzy
 msgid "Display paned dialog"
 msgstr "Mostra la finestra di dialogo a scala"
 
-#: src/option.c:610
+#: src/option.c:612
 msgid "Set orientation (hor[izontal] or vert[ical])"
 msgstr ""
 
-#: src/option.c:612
+#: src/option.c:614
 #, fuzzy
 msgid "Set initial splitter position"
 msgstr "Seleziona la percentuale iniziale"
 
-#: src/option.c:614
+#: src/option.c:616
 msgid "Set focused pane (1 or 2)"
 msgstr ""
 
-#: src/option.c:614
+#: src/option.c:616
 msgid "PANE"
 msgstr ""
 
-#: src/option.c:620
+#: src/option.c:622
 #, fuzzy
 msgid "Display picture dialog"
 msgstr "Mostra la finestra di dialogo per le liste"
 
-#: src/option.c:622
+#: src/option.c:624
 #, fuzzy
 msgid "Set initial size (fit or orig)"
 msgstr "Seleziona il font iniziale"
 
-#: src/option.c:624
+#: src/option.c:626
 msgid "Set increment for picture scaling (default - 5)"
 msgstr ""
 
-#: src/option.c:626
+#: src/option.c:628
 msgid "Set action on image changing"
 msgstr ""
 
-#: src/option.c:632
+#: src/option.c:634
 #, fuzzy
 msgid "Display popup dialog"
 msgstr "Mostra la finestra di dialogo per le liste"
 
-#: src/option.c:634
+#: src/option.c:636
 #, fuzzy
 msgid "Set alignment of title and text (left, center or right)"
 msgstr "Seleziona l'allineamento dei campi (a sinistra, centrato, a destra)"
 
-#: src/option.c:636
+#: src/option.c:638
 msgid "Set transparency"
 msgstr ""
 
-#: src/option.c:636
+#: src/option.c:638
 #, fuzzy
 msgid "PERCENT"
 msgstr "PERCENTUALE"
 
-#: src/option.c:638
+#: src/option.c:640
 msgid "Don't close popup by timeout"
 msgstr ""
 
-#: src/option.c:644
+#: src/option.c:646
 msgid "Display printing dialog"
 msgstr "Mostra una finestra di dialogo di stampa"
 
-#: src/option.c:646
+#: src/option.c:648
 #, fuzzy
 msgid "Set source type (text, image or raw)"
 msgstr "Seleziona il tipo di sorgente (TIPO - TEXT, IMAGE or RAW)"
 
-#: src/option.c:648
+#: src/option.c:650
 msgid "Add headers to page"
 msgstr "Aggiungi intestazione alla pagina"
 
-#: src/option.c:654
+#: src/option.c:656
 msgid "Display progress indication dialog"
 msgstr "Mostra la finestra di dialogo della barra di avanzamento"
 
-#: src/option.c:656
+#: src/option.c:658
 #, fuzzy
 msgid "Add the progress bar (norm, rtl, pulse, cpulse or perm)"
 msgstr "Aggiungi una barra di avanzamento (TIPO - NORM, RTL or PULSE)"
 
-#: src/option.c:658
+#: src/option.c:660
 msgid "Watch for specific bar for auto close"
 msgstr ""
 
-#: src/option.c:660
+#: src/option.c:662
 #, fuzzy
 msgid "Set alignment of bar labels (left, center or right)"
 msgstr ""
 "Seleziona l'allineamentio delle etichette nelle barre (a sinistra, centrate, "
 "a destra)"
 
-#: src/option.c:662
+#: src/option.c:664
 msgid "Set progress text"
 msgstr "Seleziona il testo della barra di avanzamento"
 
-#: src/option.c:664
+#: src/option.c:666
 #, fuzzy
 msgid "Hide text on progress bar"
 msgstr "Barra di avanzamento pulsante"
 
-#: src/option.c:666
+#: src/option.c:668
 msgid "Pulsate progress bar"
 msgstr "Barra di avanzamento pulsante"
 
-#: src/option.c:668
+#: src/option.c:670
 #, fuzzy
 msgid "Conlinuous pulsating progress bar"
 msgstr "Barra di avanzamento pulsante"
 
-#: src/option.c:671
+#: src/option.c:673
 #, no-c-format
 msgid "Dismiss the dialog when 100% has been reached"
 msgstr "Chiudi la finestra di dialogo quando arriva al 100%"
 
-#: src/option.c:674
+#: src/option.c:676
 msgid "Kill parent process if cancel button is pressed"
 msgstr "Uccidi il processo genitore quando viene schiacciato il bottone cancel"
 
-#: src/option.c:677
+#: src/option.c:679
 msgid "Right-To-Left progress bar direction"
 msgstr "Direzione della barra di avanzamento da destra a sinistra"
 
-#: src/option.c:679
+#: src/option.c:681
 msgid "Show log window"
 msgstr "Mostra la finestra dei log"
 
-#: src/option.c:681
+#: src/option.c:683
 msgid "Expand log window"
 msgstr "Espandi la finestra dei log"
 
-#: src/option.c:683
+#: src/option.c:685
 #, fuzzy
 msgid "Place log window above progress bar"
 msgstr "Colloca la finestra dei log sopra alla barra di avanzamento"
 
-#: src/option.c:685
+#: src/option.c:687
 msgid "Height of log window"
 msgstr "Altezza della finestra dei log"
 
-#: src/option.c:691
+#: src/option.c:693
 msgid "Display scale dialog"
 msgstr "Mostra la finestra di dialogo a scala"
 
-#: src/option.c:693
+#: src/option.c:695
 msgid "Set initial value"
 msgstr "Seleziona il valore iniziale"
 
-#: src/option.c:693 src/option.c:695 src/option.c:697 src/option.c:699
-#: src/option.c:703 src/option.c:770 src/option.c:772
+#: src/option.c:695 src/option.c:697 src/option.c:699 src/option.c:701
+#: src/option.c:705 src/option.c:772 src/option.c:774
 msgid "VALUE"
 msgstr "VALORE"
 
-#: src/option.c:695
+#: src/option.c:697
 msgid "Set minimum value"
 msgstr "Seleziona il valore minimo"
 
-#: src/option.c:697
+#: src/option.c:699
 msgid "Set maximum value"
 msgstr "Seleziona il valore massimo"
 
-#: src/option.c:699
+#: src/option.c:701
 msgid "Set step size"
 msgstr "Seleziona il valore del passo"
 
-#: src/option.c:701
+#: src/option.c:703
 msgid "Only allow values in step increments"
 msgstr ""
 
-#: src/option.c:703
+#: src/option.c:705
 msgid "Set paging size"
 msgstr "Seleziona la dimensione del paginamento"
 
-#: src/option.c:705
+#: src/option.c:707
 msgid "Print partial values"
 msgstr "Stampa i valori parziali"
 
-#: src/option.c:707
+#: src/option.c:709
 msgid "Hide value"
 msgstr "Nascondi il valore"
 
-#: src/option.c:709
+#: src/option.c:711
 msgid "Invert direction"
 msgstr "Inverti la direzione"
 
-#: src/option.c:711
+#: src/option.c:713
 msgid "Show +/- buttons in scale"
 msgstr ""
 
-#: src/option.c:713
+#: src/option.c:715
 msgid "Add mark to scale (may be used multiple times)"
 msgstr "Aggiungi un marcatore alla scala (può essere usato più volte)"
 
-#: src/option.c:713
+#: src/option.c:715
 msgid "NAME:VALUE"
 msgstr "NOME:VALORE"
 
-#: src/option.c:719
+#: src/option.c:721
 msgid "Display text information dialog"
 msgstr "Mostra la finestra di dialogo di testo"
 
-#: src/option.c:721
+#: src/option.c:723
 msgid "Enable text wrapping"
 msgstr "Abilita il text wrapping"
 
-#: src/option.c:723
+#: src/option.c:725
 #, fuzzy
 msgid "Set justification (left, right, center or fill)"
 msgstr "Seleziona il tipo (TIPO - a sinistra, a destra, centrato o riempi)"
 
-#: src/option.c:725
+#: src/option.c:727
 msgid "Set text margins"
 msgstr "Seleziona i margini del testo"
 
-#: src/option.c:727
+#: src/option.c:729
 #, fuzzy
 msgid "Jump to specific line"
 msgstr "Nascondi una specifica colonna"
 
-#: src/option.c:729
+#: src/option.c:731
 msgid "Use specified color for text"
 msgstr "Usa il colore specificato per il testo"
 
-#: src/option.c:731
+#: src/option.c:733
 msgid "Use specified color for background"
 msgstr "Usa il colore specificato per lo sfondo"
 
-#: src/option.c:733
+#: src/option.c:735
 msgid "Show cursor in read-only mode"
 msgstr ""
 
-#: src/option.c:735
+#: src/option.c:737
 msgid "Make URI clickable"
 msgstr "Rendi l'URI cliccabile"
 
-#: src/option.c:737
+#: src/option.c:739
 #, fuzzy
 msgid "Use specified color for links"
 msgstr "Usa il colore specificato per il testo"
 
-#: src/option.c:739
+#: src/option.c:741
 msgid "Use pango markup"
 msgstr ""
 
-#: src/option.c:741
+#: src/option.c:743
 msgid "Save file instead of print on exit"
 msgstr ""
 
-#: src/option.c:743
+#: src/option.c:745
 msgid "Confirm save the file if text was changed"
-msgstr ""
-
-#: src/option.c:750
-#, fuzzy
-msgid "Use specified langauge for syntax highlighting"
-msgstr "Usa il colore specificato per il testo"
-
-#: src/option.c:750
-msgid "LANG"
 msgstr ""
 
 #: src/option.c:752
 #, fuzzy
+msgid "Use specified langauge for syntax highlighting"
+msgstr "Usa il colore specificato per il testo"
+
+#: src/option.c:752
+msgid "LANG"
+msgstr ""
+
+#: src/option.c:754
+#, fuzzy
 msgid "Use specified theme"
 msgstr "Usa il font specificato"
 
-#: src/option.c:754
+#: src/option.c:756
 msgid "Show line numbers"
 msgstr ""
 
-#: src/option.c:756
+#: src/option.c:758
 msgid "Highlight current line"
 msgstr ""
 
-#: src/option.c:758
+#: src/option.c:760
 msgid "Enable line marks"
 msgstr ""
 
-#: src/option.c:760
+#: src/option.c:762
 msgid "Set color for first type marks"
 msgstr ""
 
-#: src/option.c:762
+#: src/option.c:764
 msgid "Set color for second type marks"
 msgstr ""
 
-#: src/option.c:764
+#: src/option.c:766
 msgid "Set position of right margin"
 msgstr ""
 
-#: src/option.c:764
+#: src/option.c:766
 msgid "[POS]"
 msgstr ""
 
-#: src/option.c:766
+#: src/option.c:768
 msgid "Highlight matching brackets"
 msgstr ""
 
-#: src/option.c:768
+#: src/option.c:770
 msgid "Use autoindent"
 msgstr ""
 
-#: src/option.c:770
+#: src/option.c:772
 #, fuzzy
 msgid "Set tabulation width"
 msgstr "Configura la larghezza"
 
-#: src/option.c:772
+#: src/option.c:774
 #, fuzzy
 msgid "Set indentation width"
 msgstr "Configura la larghezza"
 
-#: src/option.c:774
+#: src/option.c:776
 msgid "Set smart Home/End behavior"
 msgstr ""
 
-#: src/option.c:776
+#: src/option.c:778
 msgid "Enable smart backspace"
 msgstr ""
 
-#: src/option.c:778
+#: src/option.c:780
 msgid "Insert spaces instead of tabs"
 msgstr ""
 
-#: src/option.c:785
+#: src/option.c:787
 msgid "Sets a filename filter"
 msgstr "Seleziona un filtro per i file"
 
-#: src/option.c:785
+#: src/option.c:787
 msgid "NAME | PATTERN1 PATTERN2 ..."
 msgstr "NOME | PATTERN1 PATTERN2 ..."
 
-#: src/option.c:787
+#: src/option.c:789
 #, fuzzy
 msgid "Sets a mime-type filter"
 msgstr "Seleziona un filtro per i file"
 
-#: src/option.c:787
+#: src/option.c:789
 #, fuzzy
 msgid "NAME | MIME1 MIME2 ..."
 msgstr "NOME | PATTERN1 PATTERN2 ..."
 
-#: src/option.c:789
+#: src/option.c:791
 #, fuzzy
 msgid "Add filter for images"
 msgstr "Aggiungi intestazione alla pagina"
 
-#: src/option.c:789
+#: src/option.c:791
 #, fuzzy
 msgid "[NAME]"
 msgstr "NOME:ID"
 
-#: src/option.c:795 src/tools.c:71
+#: src/option.c:797 src/tools.c:71
 msgid "Print version"
 msgstr "Stampa versione"
 
-#: src/option.c:797
+#: src/option.c:799
 msgid "Load additional CSS settings from file or string"
 msgstr ""
 
-#: src/option.c:800
+#: src/option.c:802
 #, fuzzy
 msgid "Load additional CSS settings from file"
 msgstr "Carica argomenti addizionali da file"
 
-#: src/option.c:803
+#: src/option.c:805
 msgid "Set policy for horizontal scrollbars (auto, always, never)"
 msgstr ""
 
-#: src/option.c:805
+#: src/option.c:807
 msgid "Set policy for vertical scrollbars (auto, always, never)"
 msgstr ""
 
-#: src/option.c:807
+#: src/option.c:809
 msgid "Add path for search icons by name"
 msgstr ""
 
-#: src/option.c:809
+#: src/option.c:811
 msgid "Write settings to file and exit"
 msgstr ""
 
-#: src/option.c:815
+#: src/option.c:817
 msgid "Load extra arguments from file"
 msgstr "Carica argomenti addizionali da file"
 
-#: src/option.c:1050
+#: src/option.c:1052
 #, c-format
 msgid "Mark %s doesn't have a value\n"
 msgstr "Il marcatore %s non ha valori\n"
 
-#: src/option.c:1097 src/picture.c:286
+#: src/option.c:1099 src/picture.c:286
 msgid "Images"
 msgstr ""
 
-#: src/option.c:1162
+#: src/option.c:1164
 #, fuzzy, c-format
 msgid "Unknown color mode: %s\n"
 msgstr "Commando sconosciuto: '%s'\n"
 
-#: src/option.c:1181
+#: src/option.c:1183
 #, c-format
 msgid "Unknown buttons layout type: %s\n"
 msgstr "Tipo di allineamento sconosciuto: %s\n"
 
-#: src/option.c:1196
+#: src/option.c:1198
 #, c-format
 msgid "Unknown align type: %s\n"
 msgstr "Tipo di allineamento sconosciuto: %s\n"
 
-#: src/option.c:1220
+#: src/option.c:1222
 #, c-format
 msgid "Unknown justification type: %s\n"
 msgstr "Tipo di giustificazione sconosciuto: %s\n"
 
-#: src/option.c:1237
+#: src/option.c:1239
 #, fuzzy, c-format
 msgid "Unknown tab position type: %s\n"
 msgstr "Tipo di allineamento sconosciuto: %s\n"
 
-#: src/option.c:1274
+#: src/option.c:1276
 #, c-format
 msgid "Unknown ellipsize type: %s\n"
 msgstr "Tipo di arrotondamento sconosciuto: %s\n"
 
-#: src/option.c:1287
+#: src/option.c:1289
 #, fuzzy, c-format
 msgid "Unknown orientation: %s\n"
 msgstr "Segnale sconosciuto: %s\n"
 
-#: src/option.c:1302
+#: src/option.c:1304
 #, c-format
 msgid "Unknown source type: %s\n"
 msgstr "Tipo di sorgente sconosciuto: %s\n"
 
-#: src/option.c:1313
+#: src/option.c:1315
 #, fuzzy
 msgid "Progress log"
 msgstr "Log della barra di avanzamento"
 
-#: src/option.c:1326
+#: src/option.c:1328
 #, fuzzy, c-format
 msgid "Unknown size type: %s\n"
 msgstr "Tipo di arrotondamento sconosciuto: %s\n"
 
-#: src/option.c:1370
+#: src/option.c:1372
 #, fuzzy, c-format
 msgid "Unknown completion type: %s\n"
 msgstr "Tipo di allineamento sconosciuto: %s\n"
 
-#: src/option.c:1402
+#: src/option.c:1404
 #, fuzzy, c-format
 msgid "Unknown boolean format type: %s\n"
 msgstr "Tipo di allineamento sconosciuto: %s\n"
 
-#: src/option.c:1418
+#: src/option.c:1420
 #, fuzzy, c-format
 msgid "Unknown grid lines type: %s\n"
 msgstr "Tipo di allineamento sconosciuto: %s\n"
 
-#: src/option.c:1435
+#: src/option.c:1437
 #, fuzzy, c-format
 msgid "Unknown scrollbar policy type: %s\n"
 msgstr "Tipo di sorgente sconosciuto: %s\n"
 
-#: src/option.c:1486
+#: src/option.c:1488
 #, fuzzy, c-format
 msgid "Unknown window type: %s\n"
 msgstr "Tipo di allineamento sconosciuto: %s\n"
 
-#: src/option.c:1515
+#: src/option.c:1517
 #, fuzzy, c-format
 msgid "Unknown smart Home/End mode: %s\n"
 msgstr "Tipo di sorgente sconosciuto: %s\n"
 
-#: src/option.c:1625
+#: src/option.c:1627
 #, c-format
 msgid "Unknown signal: %s\n"
 msgstr "Segnale sconosciuto: %s\n"
 
-#: src/option.c:1865
+#: src/option.c:1867
 msgid "File exist. Overwrite?"
 msgstr "Il file esiste. Sovrascrivo?"
 
-#: src/option.c:2011
+#: src/option.c:2014
 msgid "File was changed. Save it?"
 msgstr ""
 
-#: src/option.c:2042
+#: src/option.c:2045
 #, fuzzy
 msgid "- Yet another dialoging program"
 msgstr "Yet another dialoging program"
 
-#: src/option.c:2046
+#: src/option.c:2049
 msgid "General options"
 msgstr "Opzioni generiche"
 
-#: src/option.c:2046
+#: src/option.c:2049
 msgid "Show general options"
 msgstr "Mostra le opzioni generiche"
 
-#: src/option.c:2052
+#: src/option.c:2055
 #, fuzzy
 msgid "Common options"
 msgstr "Opzioni della form"
 
-#: src/option.c:2052
+#: src/option.c:2055
 #, fuzzy
 msgid "Show common options"
 msgstr "Mostra le opzioni della form"
 
-#: src/option.c:2058
+#: src/option.c:2061
 #, fuzzy
 msgid "About dialog options"
 msgstr "Stampa le opzioni della finestra i dialogo"
 
-#: src/option.c:2058
+#: src/option.c:2061
 #, fuzzy
 msgid "Show custom about dialog options"
 msgstr "Mostra le opzioni della finestra di dialogo con menù a schede"
 
-#: src/option.c:2064
+#: src/option.c:2067
 #, fuzzy
 msgid "Application selection options"
 msgstr "Opzioni della selezione di font"
 
-#: src/option.c:2064
+#: src/option.c:2067
 #, fuzzy
 msgid "Show application selection options"
 msgstr "Mostra le opzioni della selezione di font"
 
-#: src/option.c:2070
+#: src/option.c:2073
 msgid "Calendar options"
 msgstr "Options del calendario"
 
-#: src/option.c:2070
+#: src/option.c:2073
 msgid "Show calendar options"
 msgstr "Mostra le opzioni del calendario"
 
-#: src/option.c:2076
+#: src/option.c:2079
 msgid "Color selection options"
 msgstr "Opzioni della selezione del colore"
 
-#: src/option.c:2076
+#: src/option.c:2079
 msgid "Show color selection options"
 msgstr "Mostra le opzioni della selezione del colore"
 
-#: src/option.c:2082
+#: src/option.c:2085
 msgid "DND options"
 msgstr "Opzioni del drag-n-drop"
 
-#: src/option.c:2082
+#: src/option.c:2085
 msgid "Show drag-n-drop options"
 msgstr "Mostra le opzioni del drag-n-drop"
 
-#: src/option.c:2088
+#: src/option.c:2091
 msgid "Text entry options"
 msgstr "Opzioni dell'elemento per l'immissione di testo"
 
-#: src/option.c:2088
+#: src/option.c:2091
 msgid "Show text entry options"
 msgstr "Mostra le opzioni dell'elemento per l'immissione di testo"
 
-#: src/option.c:2094
+#: src/option.c:2097
 msgid "File selection options"
 msgstr "Opzioni della selezione di file"
 
-#: src/option.c:2094
+#: src/option.c:2097
 msgid "Show file selection options"
 msgstr "Mostra le opzioni della selezione di file"
 
-#: src/option.c:2100
+#: src/option.c:2103
 msgid "Font selection options"
 msgstr "Opzioni della selezione di font"
 
-#: src/option.c:2100
+#: src/option.c:2103
 msgid "Show font selection options"
 msgstr "Mostra le opzioni della selezione di font"
 
-#: src/option.c:2106
+#: src/option.c:2109
 msgid "Form options"
 msgstr "Opzioni della form"
 
-#: src/option.c:2106
+#: src/option.c:2109
 msgid "Show form options"
 msgstr "Mostra le opzioni della form"
 
-#: src/option.c:2112
+#: src/option.c:2115
 #, fuzzy
 msgid "Grid options"
 msgstr "Opzioni della form"
 
-#: src/option.c:2112
+#: src/option.c:2115
 #, fuzzy
 msgid "Show grid options"
 msgstr "Mostra le opzioni della form"
 
-#: src/option.c:2119
+#: src/option.c:2122
 #, fuzzy
 msgid "HTML options"
 msgstr "Optioni delle liste"
 
-#: src/option.c:2119
+#: src/option.c:2122
 #, fuzzy
 msgid "Show HTML options"
 msgstr "Mostra le opzioni della form"
 
-#: src/option.c:2126
+#: src/option.c:2129
 msgid "Icons box options"
 msgstr "Opzioni del contenitore di icone"
 
-#: src/option.c:2126
+#: src/option.c:2129
 msgid "Show icons box options"
 msgstr "Mostra le opzioni del contenitore di icone"
 
-#: src/option.c:2132
+#: src/option.c:2135
 msgid "List options"
 msgstr "Optioni delle liste"
 
-#: src/option.c:2132
+#: src/option.c:2135
 msgid "Show list options"
 msgstr "Mostra le opzioni delle liste"
 
-#: src/option.c:2138
+#: src/option.c:2141
 msgid "Notebook options"
 msgstr "Opzioni del menù a schede"
 
-#: src/option.c:2138
+#: src/option.c:2141
 msgid "Show notebook dialog options"
 msgstr "Mostra le opzioni della finestra di dialogo con menù a schede"
 
-#: src/option.c:2145
+#: src/option.c:2148
 msgid "Notification icon options"
 msgstr "Opzioni delle icone di notifica"
 
-#: src/option.c:2146
+#: src/option.c:2149
 msgid "Show notification icon options"
 msgstr "Mostra le opzioni delle icone di notifica"
 
-#: src/option.c:2154
+#: src/option.c:2157
 #, fuzzy
 msgid "StatusNotifier/AppIndicator options"
 msgstr "Opzioni delle icone di notifica"
 
-#: src/option.c:2155
+#: src/option.c:2158
 #, fuzzy
 msgid "Show indicator options"
 msgstr "Mostra le opzioni delle finestra di dialogo"
 
-#: src/option.c:2162
+#: src/option.c:2165
 #, fuzzy
 msgid "Paned dialog options"
 msgstr "Stampa le opzioni della finestra i dialogo"
 
-#: src/option.c:2162
+#: src/option.c:2165
 #, fuzzy
 msgid "Show paned dialog options"
 msgstr "Mostra le opzioni delle finestra di dialogo"
 
-#: src/option.c:2168
+#: src/option.c:2171
 #, fuzzy
 msgid "Picture dialog options"
 msgstr "Stampa le opzioni della finestra i dialogo"
 
-#: src/option.c:2168
+#: src/option.c:2171
 #, fuzzy
 msgid "Show picture dialog options"
 msgstr "Mostra le opzioni delle finestra di dialogo"
 
-#: src/option.c:2174
+#: src/option.c:2177
 #, fuzzy
 msgid "Popup dialog options"
 msgstr "Stampa le opzioni della finestra i dialogo"
 
-#: src/option.c:2174
+#: src/option.c:2177
 #, fuzzy
 msgid "Show popup dialog options"
 msgstr "Mostra le opzioni delle finestra di dialogo"
 
-#: src/option.c:2180
+#: src/option.c:2183
 msgid "Print dialog options"
 msgstr "Stampa le opzioni della finestra i dialogo"
 
-#: src/option.c:2180
+#: src/option.c:2183
 #, fuzzy
 msgid "Show print dialog options"
 msgstr "Mostra le opzioni delle finestra di dialogo"
 
-#: src/option.c:2186
+#: src/option.c:2189
 msgid "Progress options"
 msgstr "Opzioni della barra di avanzamento"
 
-#: src/option.c:2186
+#: src/option.c:2189
 msgid "Show progress options"
 msgstr "Mostra le opzioni della barra di avanzamento"
 
-#: src/option.c:2192
+#: src/option.c:2195
 msgid "Scale options"
 msgstr "Opzione della scala"
 
-#: src/option.c:2192
+#: src/option.c:2195
 msgid "Show scale options"
 msgstr "Mostra le opzioni della scala"
 
-#: src/option.c:2198
+#: src/option.c:2201
 msgid "Text information options"
 msgstr "Opzioni della finestra del dialogo delle infomazioni"
 
-#: src/option.c:2198
+#: src/option.c:2201
 msgid "Show text information options"
 msgstr "Mostra le opzioni della finestra del dialogo delle infomazioni"
 
-#: src/option.c:2205
+#: src/option.c:2208
 #, fuzzy
 msgid "SourceView options"
 msgstr "Opzione della scala"
 
-#: src/option.c:2205
+#: src/option.c:2208
 #, fuzzy
 msgid "Show SourceView options"
 msgstr "Mostra le opzioni della form"
 
-#: src/option.c:2212
+#: src/option.c:2215
 #, fuzzy
 msgid "File filter options"
 msgstr "Opzioni della selezione di file"
 
-#: src/option.c:2212
+#: src/option.c:2215
 #, fuzzy
 msgid "Show file filter options"
 msgstr "Mostra le opzioni della selezione di file"
 
-#: src/option.c:2218
+#: src/option.c:2221
 msgid "Miscellaneous options"
 msgstr "Altre opzioni"
 
-#: src/option.c:2218
+#: src/option.c:2221
 msgid "Show miscellaneous options"
 msgstr "Mostra le altre opzioni"
 

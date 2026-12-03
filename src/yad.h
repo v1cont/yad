@@ -371,6 +371,7 @@ typedef struct {
   guint rows;
   guint cols;
   gboolean small_icons;
+  guint spacing;
 } YadGridData;
 
 #ifdef HAVE_HTML
