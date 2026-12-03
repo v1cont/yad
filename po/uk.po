@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: YAD\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-12-03 12:13+0200\n"
+"POT-Creation-Date: 2026-12-03 16:08+0200\n"
 "PO-Revision-Date: 2026-12-03 12:15+0200\n"
 "Last-Translator: Victor Ananjevsky <victor@sanana.kiev.ua>\n"
 "Language-Team: \n"
@@ -943,7 +943,7 @@ msgid "Set number of grid columns"
 msgstr "Задати кількість стовпчиків у сітці"
 
 #: src/option.c:429
-msgid "Set number of grid rowss"
+msgid "Set number of grid rows"
 msgstr "Задати кількість рядків у сітці"
 
 #: src/option.c:431

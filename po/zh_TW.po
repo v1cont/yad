@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: yad 0.17.0\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-12-03 12:13+0200\n"
+"POT-Creation-Date: 2026-12-03 16:08+0200\n"
 "PO-Revision-Date: 2012-02-28 16:08+0800\n"
 "Last-Translator: Wei-Lun Chao <chaoweilun@gmail.com>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@linux.org.tw>\n"
@@ -977,7 +977,7 @@ msgstr "設定表單中的欄數量"
 
 #: src/option.c:429
 #, fuzzy
-msgid "Set number of grid rowss"
+msgid "Set number of grid rows"
 msgstr "設定表單中的欄數量"
 
 #: src/option.c:431

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: yad git\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-12-03 12:13+0200\n"
+"POT-Creation-Date: 2026-12-03 16:08+0200\n"
 "PO-Revision-Date: 2026-01-01 15:41+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -958,7 +958,7 @@ msgstr "ფორმაში სვეტების რაოდენობ�
 
 #: src/option.c:429
 #, fuzzy
-msgid "Set number of grid rowss"
+msgid "Set number of grid rows"
 msgstr "ფორმაში სვეტების რაოდენობის დაყენება"
 
 #: src/option.c:431

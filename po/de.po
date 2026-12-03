@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: yad\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-12-03 12:13+0200\n"
+"POT-Creation-Date: 2026-12-03 16:08+0200\n"
 "PO-Revision-Date: 2009-11-30 16:53+0100\n"
 "Last-Translator: Manfred Mueller aka Quax<mmueller@live-modules.org>\n"
 "Language-Team: German translations at Lin2Go <mmueller@live-modules.org>\n"
@@ -991,8 +991,9 @@ msgid "Set number of grid columns"
 msgstr "Dialogtitel angeben"
 
 #: src/option.c:429
-msgid "Set number of grid rowss"
-msgstr ""
+#, fuzzy
+msgid "Set number of grid rows"
+msgstr "Dialogtitel angeben"
 
 #: src/option.c:431
 #, fuzzy

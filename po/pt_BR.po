@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Brazilian\n"
 "Report-Msgid-Bugs-To: victor@sanana.kiev.ua\n"
-"POT-Creation-Date: 2026-12-03 12:13+0200\n"
+"POT-Creation-Date: 2026-12-03 16:08+0200\n"
 "PO-Revision-Date: 2026-09-21 08:30-0300\n"
 "Last-Translator: Cristiano Fraga G. Nunes <cfgnunes@gmail.com>\n"
 "Language-Team: Brazilian\n"
@@ -947,7 +947,7 @@ msgstr "Definir o número de colunas no formulário"
 
 #: src/option.c:429
 #, fuzzy
-msgid "Set number of grid rowss"
+msgid "Set number of grid rows"
 msgstr "Definir o número de colunas no formulário"
 
 #: src/option.c:431
