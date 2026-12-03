@@ -46,7 +46,7 @@ paned_create_widget (GtkWidget * dlg)
     exit (-1);
 
   /* create widget */
-  paned = w = gtk_paned_new (options.paned_data.orient);
+  paned = w = gtk_paned_new (options.common_data.orient);
   gtk_widget_set_name (w, "yad-paned-widget");
 
   s = gtk_socket_new ();

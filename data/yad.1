@@ -51,6 +51,9 @@ Display font selection dialog.
 .B \-\-form
 Display form dialog
 .TP
+.B \-\-grid
+Display grid dialog
+.TP
 .B \-\-html
 Display HTML dialog
 .TP
@@ -631,6 +634,30 @@ Output field values row by row if several columns is specified.
 Output index of active element instead of text for combo-box fields.
 .PP
 Additional data in command line interprets as a default values for form fields. A special value \fI@disabled@\fP makes corresponding field inactive. If no extra arguments specified in a command line, data will be readed from stdin, one value per line. Cycled reading means that for \fIN\fP fields \fIN+1\fP value will replace the first field. Empty values are skipped when reading from stdin.
+
+.SS Grid dialog
+.TP
+.B \-\-cell=\fLABEL\fP
+Add grid cell. \fILABEL\fP is a string in form \fINAME[!TIP[!ICON]]\fP separated by the value of \fI\-\-icom-separator\fP argument.
+.TP
+.B \-\-cols=\fINUMBER\fP
+Set number of grid columns to \fINUMBER\fP.
+.TP
+.B \-\-rows=\fINUMBER\fP
+Set number of grid rows to \fINUMBER\fP.
+.TP
+.B \-\-small-icons
+Use small icons in cells.
+.TP
+.B \-\-orient=\fITYPE\fP
+Set cell label and icon orientation. \fITYPE\fP can be \fIhor[izontal]\fP or \fIvert[ical]\fP.
+.TP
+.B \-\-align=TYPE
+Set alignment of cell labels to \fITYPE\fP (\fIleft\fP, \fIcenter\fP or \fIright\fP).
+.TP
+.B \-\-homogeneous
+Makes grid rowss height ans columns width the same size.
+
 
 .SS HTML options
 .TP
@@ -1363,6 +1390,7 @@ yad-form-label@GtkLabel@Label field in form
 yad-form-scale@GtkScale@Scale widget in form
 yad-form-separator@GtkSeparator@Separator in form
 yad-form-text@GtkTextView@Multiline text field in form
+yad-grid-cell@GtkBox@Cell in grid
 yad-icons-full@GtkIconView@Icons widget for normal mode
 yad-icons-compact@GtkTreeView@Icons widget for compact mode
 yad-list-widget@GtkTreeView@List widget

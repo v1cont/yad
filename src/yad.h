@@ -79,6 +79,7 @@ typedef enum {
   YAD_MODE_FILE,
   YAD_MODE_FONT,
   YAD_MODE_FORM,
+  YAD_MODE_GRID,
 #ifdef HAVE_HTML
   YAD_MODE_HTML,
 #endif
@@ -204,8 +205,15 @@ typedef struct {
 typedef struct {
   gchar *name;
   gchar *tip;
+  gchar *icon;
   YadFieldType type;
 } YadField;
+
+typedef struct {
+  gchar *name;
+  gchar *tip;
+  gchar *icon;
+} YadCell;
 
 typedef struct {
   gchar *name;
@@ -356,8 +364,14 @@ typedef struct {
   guint focus_field;
   gboolean cycle_read;
   gboolean align_buttons;
-  gboolean homogeneous;
 } YadFormData;
+
+typedef struct {
+  GSList *cells;
+  guint rows;
+  guint cols;
+  gboolean small_icons;
+} YadGridData;
 
 #ifdef HAVE_HTML
 typedef struct {
@@ -433,7 +447,6 @@ typedef struct {
 #endif
 
 typedef struct {
-  GtkOrientation orient;
   gint splitter;
   gint focused;
 } YadPanedData;
@@ -536,6 +549,7 @@ typedef struct {
   gchar *date_format;
   guint float_precision;
   gdouble align;
+  GtkOrientation orient;
   gboolean listen;
   gboolean preview;
   gboolean large_preview;
@@ -544,6 +558,7 @@ typedef struct {
   gboolean num_output;
   gboolean hide_text;
   gint icon_size;
+  gboolean homogeneous;
   gboolean enable_search;
   gboolean file_op;
   gboolean scroll;
@@ -625,6 +640,7 @@ typedef struct {
   YadFileData file_data;
   YadFontData font_data;
   YadFormData form_data;
+  YadGridData grid_data;
 #ifdef HAVE_HTML
   YadHtmlData html_data;
 #endif
@@ -725,6 +741,7 @@ GtkWidget *entry_create_widget (GtkWidget *dlg);
 GtkWidget *file_create_widget (GtkWidget *dlg);
 GtkWidget *font_create_widget (GtkWidget *dlg);
 GtkWidget *form_create_widget (GtkWidget *dlg);
+GtkWidget *grid_create_widget (GtkWidget *dlg);
 #ifdef HAVE_HTML
 GtkWidget *html_create_widget (GtkWidget *dlg);
 #endif

@@ -16,6 +16,7 @@ yad_SOURCES = 		\
 	file.c			\
 	font.c			\
 	form.c			\
+	grid.c			\
 	icons.c			\
 	list.c			\
 	notebook.c		\

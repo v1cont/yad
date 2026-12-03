@@ -21,10 +21,11 @@
 
 #include "yad.h"
 
+static gboolean add_bar (const gchar *, const gchar *, gpointer, GError **);
 static gboolean add_button (const gchar *, const gchar *, gpointer, GError **);
+static gboolean add_cell (const gchar *, const gchar *, gpointer, GError **);
 static gboolean add_column (const gchar *, const gchar *, gpointer, GError **);
 static gboolean add_field (const gchar *, const gchar *, gpointer, GError **);
-static gboolean add_bar (const gchar *, const gchar *, gpointer, GError **);
 static gboolean add_scale_mark (const gchar *, const gchar *, gpointer, GError **);
 static gboolean add_palette (const gchar *, const gchar *, gpointer, GError **);
 static gboolean add_confirm_overwrite (const gchar *, const gchar *, gpointer, GError **);
@@ -73,6 +74,7 @@ static gboolean entry_mode = FALSE;
 static gboolean file_mode = FALSE;
 static gboolean font_mode = FALSE;
 static gboolean form_mode = FALSE;
+static gboolean grid_mode = FALSE;
 #ifdef HAVE_HTML
 static gboolean html_mode = FALSE;
 #endif
@@ -401,7 +403,7 @@ static GOptionEntry form_options[] = {
     N_("Set alignment of filed labels (left, center or right)"), N_("TYPE") },
   { "columns", 0, 0, G_OPTION_ARG_INT, &options.form_data.columns,
     N_("Set number of columns in form"), N_("NUMBER") },
-  { "homogeneous", 0, 0, G_OPTION_ARG_NONE, &options.form_data.homogeneous,
+  { "homogeneous", 0, G_OPTION_FLAG_NOALIAS, G_OPTION_ARG_NONE, &options.common_data.homogeneous,
     N_("Make form fields height and columns width the same size"), NULL },
   { "output-by-row", 0, 0, G_OPTION_ARG_NONE, &options.form_data.output_by_row,
     N_("Order output fields by rows"), NULL },
@@ -413,6 +415,26 @@ static GOptionEntry form_options[] = {
     N_("Align labels on button fields"), NULL },
   { "changed-action", 0, 0, G_OPTION_ARG_STRING, &options.action_data.changed,
     N_("Set changed action"), N_("CMD") },
+  { NULL }
+};
+
+static GOptionEntry grid_options[] = {
+  { "grid", 0, G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &grid_mode,
+    N_("Display grid dialog"), NULL },
+  { "cell", 0, 0, G_OPTION_ARG_CALLBACK, add_cell,
+    N_ ("Add cell to grid"), N_("LABEL") },
+  { "cols", 0, 0, G_OPTION_ARG_INT, &options.grid_data.cols,
+    N_("Set number of grid columns"), N_("NUMBER") },
+  { "rows", 0, 0, G_OPTION_ARG_INT, &options.grid_data.rows,
+    N_("Set number of grid rowss"), N_("NUMBER") },
+  { "small-icons", 0, 0, G_OPTION_ARG_NONE, &options.grid_data.small_icons,
+    N_("Use small icons"), NULL },
+  { "orient", 0, G_OPTION_FLAG_NOALIAS, G_OPTION_ARG_CALLBACK, set_orient,
+    N_("Set cell orientation (hor[izontal] or vert[ical])"), N_("TYPE") },
+  { "align", 0, G_OPTION_FLAG_NOALIAS, G_OPTION_ARG_CALLBACK, set_align,
+    N_("Set alignment of filed labels (left, center or right)"), N_("TYPE") },
+  { "homogeneous", 0, G_OPTION_FLAG_NOALIAS, G_OPTION_ARG_NONE, &options.common_data.homogeneous,
+    N_("Make grid rows height and columns width the same size"), NULL },
   { NULL }
 };
 
@@ -588,7 +610,7 @@ static GOptionEntry paned_options[] = {
     N_("Set orientation (hor[izontal] or vert[ical])"), N_("TYPE") },
   { "splitter", 0, 0, G_OPTION_ARG_INT, &options.paned_data.splitter,
     N_("Set initial splitter position"), N_("POS") },
-  { "focused", 0, 0, G_OPTION_ARG_INT, &options.paned_data.focused,
+  { "focused", 0, G_OPTION_FLAG_NOALIAS, G_OPTION_ARG_INT, &options.paned_data.focused,
     N_("Set focused pane (1 or 2)"), N_("PANE") },
   { NULL }
 };
@@ -818,6 +840,30 @@ add_button (const gchar * option_name, const gchar * value, gpointer data, GErro
   g_strfreev (bstr);
   return TRUE;
 }
+
+static gboolean
+add_cell (const gchar * option_name, const gchar * value, gpointer data, GError ** err)
+{
+  YadCell *cell;
+
+  cell = g_new0 (YadCell, 1);
+
+  if (value)
+    {
+      gchar **names = g_strsplit (value, options.common_data.item_separator, 3);
+      cell->name = names[0];
+      cell->tip = names[1];
+      cell->icon = names[2];
+      //g_strfreev (names);
+    }
+  else
+    cell->name = g_strdup ("");
+
+  options.grid_data.cells = g_slist_append (options.grid_data.cells, cell);
+
+  return TRUE;
+}
+
 
 static gboolean
 add_column (const gchar * option_name, const gchar * value, gpointer data, GError ** err)
@@ -1234,9 +1280,9 @@ static gboolean
 set_orient (const gchar * option_name, const gchar * value, gpointer data, GError ** err)
 {
   if (strncasecmp (value, "hor", 3) == 0)
-    options.paned_data.orient = GTK_ORIENTATION_HORIZONTAL;
+    options.common_data.orient = GTK_ORIENTATION_HORIZONTAL;
   else if (strncasecmp (value, "vert", 4) == 0)
-    options.paned_data.orient = GTK_ORIENTATION_VERTICAL;
+    options.common_data.orient = GTK_ORIENTATION_VERTICAL;
   else
     g_printerr (_("Unknown orientation: %s\n"), value);
 
@@ -1601,6 +1647,8 @@ yad_set_mode (void)
     options.mode = YAD_MODE_FONT;
   else if (form_mode)
     options.mode = YAD_MODE_FORM;
+  else if (grid_mode)
+    options.mode = YAD_MODE_GRID;
 #ifdef HAVE_HTML
   else if (html_mode)
     options.mode = YAD_MODE_HTML;
@@ -1731,6 +1779,7 @@ yad_options_init (void)
   options.common_data.float_precision = 3;
   options.common_data.vertical = FALSE;
   options.common_data.align = 0.0;
+  options.common_data.orient = GTK_ORIENTATION_VERTICAL;
   options.common_data.listen = FALSE;
   options.common_data.preview = FALSE;
   options.common_data.large_preview = settings->large_preview;
@@ -1743,6 +1792,7 @@ yad_options_init (void)
   options.common_data.bool_fmt = YAD_BOOL_FMT_UT;
   options.common_data.complete = YAD_COMPLETE_SIMPLE;
   options.common_data.icon_size = 0;
+  options.common_data.homogeneous = FALSE;
   options.common_data.scroll = FALSE;
   options.common_data.enable_search = TRUE;
   options.common_data.file_op = FALSE;
@@ -1828,7 +1878,12 @@ yad_options_init (void)
   options.form_data.focus_field = 1;
   options.form_data.cycle_read = FALSE;
   options.form_data.align_buttons = FALSE;
-  options.form_data.homogeneous = FALSE;
+
+  /* Initialize grid data */
+  options.grid_data.cells = NULL;
+  options.grid_data.rows = 0;
+  options.grid_data.cols = 0;
+  options.grid_data.small_icons = FALSE;
 
 #ifdef HAVE_HTML
   /* Initialize html data */
@@ -1899,7 +1954,6 @@ yad_options_init (void)
 #endif
 
   /* Initialize paned data */
-  options.paned_data.orient = GTK_ORIENTATION_VERTICAL;
   options.paned_data.splitter = -1;
   options.paned_data.focused = 1;
 
@@ -2051,6 +2105,12 @@ yad_create_context (void)
   /* Add form option entries */
   a_group = g_option_group_new ("form", _("Form options"), _("Show form options"), NULL, NULL);
   g_option_group_add_entries (a_group, form_options);
+  g_option_group_set_translation_domain (a_group, GETTEXT_PACKAGE);
+  g_option_context_add_group (tmp_ctx, a_group);
+
+  /* Add grid option entries */
+  a_group = g_option_group_new ("grid", _("Grid options"), _("Show grid options"), NULL, NULL);
+  g_option_group_add_entries (a_group, grid_options);
   g_option_group_set_translation_domain (a_group, GETTEXT_PACKAGE);
   g_option_context_add_group (tmp_ctx, a_group);
 

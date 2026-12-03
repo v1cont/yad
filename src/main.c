@@ -291,6 +291,9 @@ create_layout (GtkWidget *dlg)
     case YAD_MODE_FORM:
       mw = form_create_widget (dlg);
       break;
+    case YAD_MODE_GRID:
+      mw = grid_create_widget (dlg);
+      break;
 #ifdef HAVE_HTML
     case YAD_MODE_HTML:
       mw = html_create_widget (dlg);
@@ -573,7 +576,8 @@ create_dialog (void)
         }
       else
         {
-          if (options.mode == YAD_MODE_PROGRESS || options.mode == YAD_MODE_DND || options.mode == YAD_MODE_PICTURE)
+          if (options.mode == YAD_MODE_GRID || options.mode == YAD_MODE_PROGRESS ||
+              options.mode == YAD_MODE_DND || options.mode == YAD_MODE_PICTURE)
             {
               /* add close button */
               btn = gtk_button_new ();
@@ -723,7 +727,7 @@ yad_print_result (void)
     case YAD_MODE_TEXTINFO:
       text_print_result ();
       break;
-    default:;
+    default: ;
     }
 }
 
