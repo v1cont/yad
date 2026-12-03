@@ -19,17 +19,32 @@
 
 #include "yad.h"
 
+static gboolean
+cell_clicked (GtkWidget *w, GdkEventButton *ev, gpointer d)
+{
+  if (ev->button == 1)
+    {
+      run_command_async ((gchar *) d);
+      return TRUE;
+    }
+
+  return FALSE;
+}
+
 GtkWidget *
 grid_create_widget (GtkWidget * dlg)
 {
   GtkWidget *grid;
   guint r, c;
   guint cnum;
+  gboolean has_cb;
 
   if (options.grid_data.rows == 0 || options.grid_data.cols == 0)
     return NULL;
 
   cnum = g_slist_length (options.grid_data.cells);
+
+  has_cb = (options.extra_data != NULL);
 
   grid = gtk_grid_new ();
   gtk_grid_set_row_spacing (GTK_GRID (grid), 5);
@@ -43,7 +58,7 @@ grid_create_widget (GtkWidget * dlg)
       for (c = 0; c < options.grid_data.cols; c++)
         {
           YadCell *cell;
-          GtkWidget *box, *lbl, *img;
+          GtkWidget *ev, *box, *lbl, *img;
           guint cn;
 
           cn = r * options.grid_data.cols + c;
@@ -52,8 +67,12 @@ grid_create_widget (GtkWidget * dlg)
 
           cell = g_slist_nth_data (options.grid_data.cells, cn);
 
+          ev = gtk_event_box_new ();
+
           box = gtk_box_new (options.common_data.orient, 2);
           gtk_widget_set_name (box, "yad-grid-cell");
+
+          gtk_container_add (GTK_CONTAINER (ev), box);
 
           gtk_widget_set_hexpand (box, TRUE);
           gtk_widget_set_vexpand (box, TRUE);
@@ -94,7 +113,15 @@ grid_create_widget (GtkWidget * dlg)
             gtk_box_pack_start (GTK_BOX (box), img, TRUE, TRUE, 2);
           gtk_box_pack_start (GTK_BOX (box), lbl, TRUE, TRUE, 2);
 
-          gtk_grid_attach (GTK_GRID (grid), box, c, r, 1, 1);
+          gtk_grid_attach (GTK_GRID (grid), ev, c, r, 1, 1);
+
+          if (has_cb)
+            {
+              if (options.extra_data[cn])
+                g_signal_connect (G_OBJECT (ev), "button-press-event", G_CALLBACK (cell_clicked), options.extra_data[cn]);
+              else
+                has_cb = FALSE;
+            }
         }
     }
 

@@ -426,7 +426,7 @@ static GOptionEntry grid_options[] = {
   { "cols", 0, 0, G_OPTION_ARG_INT, &options.grid_data.cols,
     N_("Set number of grid columns"), N_("NUMBER") },
   { "rows", 0, 0, G_OPTION_ARG_INT, &options.grid_data.rows,
-    N_("Set number of grid rowss"), N_("NUMBER") },
+    N_("Set number of grid rows"), N_("NUMBER") },
   { "small-icons", 0, 0, G_OPTION_ARG_NONE, &options.grid_data.small_icons,
     N_("Use small icons"), NULL },
   { "orient", 0, G_OPTION_FLAG_NOALIAS, G_OPTION_ARG_CALLBACK, set_orient,
